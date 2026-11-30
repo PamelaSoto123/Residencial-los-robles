@@ -85,8 +85,16 @@ function App() {
             </p>
 
             <p>
-              <strong>Repositorio:</strong> pendiente de agregar
-            </p>
+  <strong>Repositorio de GitHub:</strong>
+</p>
+
+<a
+  href="https://github.com/PamelaSoto123/Residencial-los-robles"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Ver código del proyecto en GitHub
+</a>
           </section>
         );
 
