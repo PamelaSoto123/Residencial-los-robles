@@ -65,3 +65,14 @@ button {
 button:hover {
   background-color: #3d6287;
 }
+nav button {
+  background-color: transparent;
+  color: #294867;
+  font-weight: bold;
+  padding: 10px;
+}
+
+nav button:hover {
+  background-color: #c5d7e8;
+  color: #294867;
+}
